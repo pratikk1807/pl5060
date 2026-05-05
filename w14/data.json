@@ -1,0 +1,8 @@
+[
+    { "name": "Rahul", "age": 21, "course": "Computer" },
+    { "name": "Sneha", "age": 22, "course": "IT" },
+    { "name": "Amit", "age": 23, "course": "ENTC" },
+    { "name": "Ram", "age": 21, "course": "Computer" },
+    { "name": "Samarth", "age": 22, "course": "Manufacturing" },
+    { "name": "Sanyam", "age": 23, "course": "Civil" }
+]

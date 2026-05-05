@@ -1,0 +1,58 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: rgb(255, 253, 253);
+    color: black;
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    background-color: red;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+nav{
+    background-color: blue;
+    text-align: center;
+    padding: 10px;
+}
+nav a{
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-size: 16px;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+
+section {
+  background-color: white;
+  margin: 20px auto;
+  padding: 20px;
+  width: 80%;
+}
+section h2 {
+  color: #003366;
+  border-bottom: 2px solid #003366;
+  padding-bottom: 5px;
+}
+
+.card {
+  border: 1px solid #cccccc;
+  padding: 15px;
+  margin-top: 10px;
+}
+.card h3 {
+  color: #cc0000;
+}
+
+footer{
+    background-color: bisque;
+    color:yellowgreen;
+    padding: 15px;
+    margin-top: 15px;
+    text-align: center;
+}

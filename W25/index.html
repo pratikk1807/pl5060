@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+  <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+  <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+</head>
+<body>
+
+  <!-- ══ PAGE 1 - HOME ══ -->
+  <div data-role="page" id="home">
+
+    <div data-role="header">
+      <h1>My Portfolio</h1>
+    </div>
+
+    <div data-role="content">
+      <p>Welcome to my mobile portfolio!</p>
+
+      <div data-role="navbar">
+        <ul>
+          <li><a href="#home" class="ui-btn-active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div data-role="footer">
+      <h4>Rahul Sharma</h4>
+    </div>
+
+  </div>
+
+  <!-- ══ PAGE 2 - ABOUT ══ -->
+  <div data-role="page" id="about">
+
+    <div data-role="header">
+      <a href="#home" data-rel="back" class="ui-btn-left">Back</a>
+      <h1>About Me</h1>
+    </div>
+
+    <div data-role="content">
+      <p><b>Name:</b> Rahul Sharma</p>
+      <p><b>College:</b> PICT Pune</p>
+      <p><b>Degree:</b> BE Computer Engineering</p>
+      <p><b>Year:</b> Final Year</p>
+      <p>I am a passionate web developer who loves building websites and learning new technologies.</p>
+    </div>
+
+    <div data-role="footer">
+      <h4>Rahul Sharma</h4>
+    </div>
+
+  </div>
+
+  <!-- ══ PAGE 3 - PROJECTS ══ -->
+  <div data-role="page" id="projects">
+
+    <div data-role="header">
+      <a href="#home" data-rel="back" class="ui-btn-left">Back</a>
+      <h1>Projects</h1>
+    </div>
+
+    <div data-role="content">
+
+      <div data-role="collapsible" data-collapsed="false">
+        <h3>Food Ordering Website</h3>
+        <p>A website where users can browse menus and order food online. Built using HTML, CSS and JavaScript.</p>
+      </div>
+
+      <div data-role="collapsible">
+        <h3>Student Result System</h3>
+        <p>A system to manage and view student results. Built using Angular and MongoDB.</p>
+      </div>
+
+      <div data-role="collapsible">
+        <h3>Weather Application</h3>
+        <p>A weather app that shows temperature and conditions for any city. Built using JavaScript and AJAX.</p>
+      </div>
+
+    </div>
+
+    <div data-role="footer">
+      <h4>Rahul Sharma</h4>
+    </div>
+
+  </div>
+
+  <!-- ══ PAGE 4 - SKILLS ══ -->
+  <div data-role="page" id="skills">
+
+    <div data-role="header">
+      <a href="#home" data-rel="back" class="ui-btn-left">Back</a>
+      <h1>Skills</h1>
+    </div>
+
+    <div data-role="content">
+      <ul>
+        <li>HTML and CSS</li>
+        <li>JavaScript</li>
+        <li>Bootstrap</li>
+        <li>Angular</li>
+        <li>Node.js</li>
+        <li>MongoDB</li>
+        <li>Python</li>
+        <li>Git</li>
+      </ul>
+    </div>
+
+    <div data-role="footer">
+      <h4>Rahul Sharma</h4>
+    </div>
+
+  </div>
+
+  <!-- ══ PAGE 5 - CONTACT ══ -->
+  <div data-role="page" id="contact">
+
+    <div data-role="header">
+      <a href="#home" data-rel="back" class="ui-btn-left">Back</a>
+      <h1>Contact Info</h1>
+    </div>
+
+    <div data-role="content">
+      <p><b>Email:</b> rahul@email.com</p>
+      <p><b>Phone:</b> +91 98765 43210</p>
+      <p><b>GitHub:</b> github.com/rahul</p>
+      <p><b>LinkedIn:</b> linkedin.com/in/rahul</p>
+      <p><b>Location:</b> Pune, Maharashtra</p>
+    </div>
+
+    <div data-role="footer">
+      <h4>Rahul Sharma</h4>
+    </div>
+
+  </div>
+
+</body>
+</html>

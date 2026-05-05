@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Rahul Sharma",
+    "designation": "Software Engineer",
+    "department": "IT",
+    "salary": 60000,
+    "image": "https://source.unsplash.com/100x100/?man,face"
+  },
+  {
+    "name": "Priya Mehta",
+    "designation": "HR Manager",
+    "department": "HR",
+    "salary": 50000,
+    "image": "https://source.unsplash.com/100x100/?woman,face"
+  },
+  {
+    "name": "Amit Patel",
+    "designation": "Data Analyst",
+    "department": "Analytics",
+    "salary": 55000,
+    "image": "https://source.unsplash.com/100x100/?person,face"
+  }
+]

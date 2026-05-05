@@ -1,0 +1,10 @@
+[
+  { "name": "Headphones", "price": 2999, "image": "https://source.unsplash.com/200x200/?headphones" },
+  { "name": "Smartwatch", "price": 4999, "image": "https://source.unsplash.com/200x200/?watch" },
+  { "name": "Laptop", "price": 55000, "image": "https://source.unsplash.com/200x200/?laptop" },
+  { "name": "Phone", "price": 20000, "image": "https://source.unsplash.com/200x200/?mobile" },
+  { "name": "Headphones", "price": 2999, "image": "https://source.unsplash.com/200x200/?headphones" },
+  { "name": "Smartwatch", "price": 4999, "image": "https://source.unsplash.com/200x200/?watch" },
+  { "name": "Laptop", "price": 55000, "image": "https://source.unsplash.com/200x200/?laptop" },
+  { "name": "Phone", "price": 20000, "image": "https://source.unsplash.com/200x200/?mobile" }
+]

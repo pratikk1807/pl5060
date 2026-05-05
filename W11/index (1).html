@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Login & Registration</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            width: 350px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 6px 0;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        input:focus {
+            border-color: #667eea;
+            box-shadow: 0 0 5px #667eea;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #5a67d8;
+        }
+
+        hr {
+            margin: 20px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Registration</h2>
+
+        <input id="name" placeholder="Name">
+        <input id="email" placeholder="Email">
+        <input id="mobile" placeholder="Mobile Number">
+        <input id="dob" type="date">
+        <input id="city" placeholder="City">
+        <input id="address" placeholder="Address">
+        <input id="username" placeholder="Username">
+        <input id="password" type="password" placeholder="Password">
+
+        <button onclick="register()">Register</button>
+
+        <hr>
+
+        <h2>Login</h2>
+
+        <input id="loginUser" placeholder="Username">
+        <input id="loginPass" type="password" placeholder="Password">
+
+        <button onclick="login()">Login</button>
+
+    </div>
+
+    <script>
+        function validate(user) {
+            if (!user.name || !user.email || !user.mobile || !user.dob || !user.city || !user.address || !user.username || !user.password) {
+                alert("All fields are required");
+                return false;
+            }
+
+            if (!user.email.includes("@") || !user.email.includes(".")) {
+                alert("Enter valid email");
+                return false;
+            }
+
+            if (user.mobile.length !== 10 || isNaN(user.mobile)) {
+                alert("Enter valid 10 digit mobile number");
+                return false;
+            }
+
+            if (user.password.length < 6) {
+                alert("Password must be at least 6 characters");
+                return false;
+            }
+
+            return true;
+        }
+
+        function register() {
+            let user = {
+                name: document.getElementById("name").value,
+                email: document.getElementById("email").value,
+                mobile: document.getElementById("mobile").value,
+                dob: document.getElementById("dob").value,
+                city: document.getElementById("city").value,
+                address: document.getElementById("address").value,
+                username: document.getElementById("username").value,
+                password: document.getElementById("password").value
+            };
+
+            if (!validate(user)) return;
+
+            fetch("https://jsonplaceholder.typicode.com/posts", {
+                method: "POST",
+                body: JSON.stringify(user),
+                headers: {
+                    "Content-Type": "application/json"
+                }
+            })
+                .then(response => response.json())
+                .then(() => {
+                    let users = JSON.parse(localStorage.getItem("users")) || [];
+                    users.push(user);
+                    localStorage.setItem("users", JSON.stringify(users));
+
+                    alert("Registered Successfully");
+                });
+        }
+
+        function login() {
+            let users = JSON.parse(localStorage.getItem("users")) || [];
+
+            let username = document.getElementById("loginUser").value;
+            let password = document.getElementById("loginPass").value;
+
+            let found = users.find(user => user.username === username && user.password === password);
+
+            if (found) {
+                window.location.href = "view.html";
+            } else {
+                alert("Invalid username or password");
+            }
+        }
+    </script>
+
+</body>
+
+</html>

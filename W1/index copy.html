@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Tables With Pagination</title>
+</head>
+<body>
+    <h1>Table</h1>
+      <table>
+        <thead>
+            <tr>
+                <th><strong>Products Image</strong></th>
+                <th><strong>Product Name</strong></th>
+                <th><strong>Price (INR ₹)</strong></th>
+                <th><strong>Description </strong></th>
+            </tr>
+        </thead>
+        <tbody id="product_table"></tbody>
+      </table>
+
+      <div class="pagination">
+        <button onclick="prevpage()"> <- Previous </button>
+        <span id="pageinfo"></span>
+        <button onclick="nextpage()"> NEXT -> </button>
+
+        
+        
+      </div>
+      <script src="script.js"></script>
+</body>
+</html>

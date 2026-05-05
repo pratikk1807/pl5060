@@ -1,0 +1,90 @@
+/* whole page */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #000000;
+  margin: 0;
+  padding: 0;
+}
+
+/* top banner */
+header {
+  background-color: #003366;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+/* navigation bar */
+nav {
+  background-color: #cc0000;
+  text-align: center;
+  padding: 10px;
+}
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-size: 16px;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* each section */
+section {
+  background-color: white;
+  margin: 20px auto;
+  padding: 20px;
+  width: 80%;
+}
+section h2 {
+  color: #003366;
+  border-bottom: 2px solid #cc0000;
+  padding-bottom: 5px;
+}
+
+/* card boxes - used in W2 */
+.card {
+  border: 1px solid #cccccc;
+  padding: 15px;
+  margin-top: 10px;
+}
+.card h3 {
+  color: #cc0000;
+}
+
+/* lists - used in W3 and W4 */
+ol, ul {
+  margin-left: 20px;
+  line-height: 2;
+}
+
+/* table - used in W3 and W4 */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+th {
+  background-color: #003366;
+  color: white;
+  padding: 10px;
+  text-align: left;
+}
+td {
+  padding: 10px;
+  border-bottom: 1px solid #cccccc;
+}
+tr:hover {
+  background-color: #f0f0f0;
+}
+
+/* bottom footer */
+footer {
+  background-color: #003366;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
